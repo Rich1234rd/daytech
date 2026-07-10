@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+#roller {
+  animation: rolls 8s ease-in-out infinite;
+}
+@keyframes rolls {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+section {
+  width: 100%;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+button {
+  cursor: pointer;
+}
